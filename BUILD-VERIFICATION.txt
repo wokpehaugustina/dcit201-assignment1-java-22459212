@@ -1,0 +1,77 @@
+# Build verification
+
+## q1-encapsulation — PASS
+```text
+Valid deposit: true
+Invalid deposit (zero): false
+Withdrawal with wrong PIN: false
+Successful withdrawal: true
+Transfer to Kwame: true
+Withdrawal larger than balance: false
+Withdrawal breaking daily limit: false
+Change PIN: true
+Withdrawal using new PIN: true
+Invalid phone number caught: Phone number must be 10 digits and start with 0.
+
+Final wallets:
+Ama Mensah (024****567): GHS 2000.00
+Kwame Boateng (055****543): GHS 1000.00
+Ama transactions: 4
+Kwame transactions: 1
+
+```
+
+## q2-inheritance — PASS
+```text
+Reg: GR-1234-24 | Capacity: 15 | Route: Madina - Legon
+Fare for 20 km: GHS 21.00
+
+Reg: GR-5678-24 | Capacity: 4 | A/C: Yes
+Fare for 20 km: GHS 48.00
+
+Reg: AS-2468-25 | Capacity: 50 | Company: STC
+Fare for 20 km: GHS 55.00
+
+Reg: GT-1357-25 | Capacity: 35 | Company: VIP Jeoun | Wi-Fi: Yes
+Fare for 20 km: GHS 105.00
+
+
+```
+
+## q3-polymorphism — PASS
+```text
+STAFF PAYROLL
+ID: ST001 | Name: Akosua Mensah | Role: Salaried | Pay: GHS 4500.00
+ID: ST002 | Name: Kojo Asare | Role: Hourly | Pay: GHS 4375.00
+ID: ST003 | Name: Esi Owusu | Role: Commission | Pay: GHS 2600.00
+ID: ST004 | Name: Yaw Boateng | Role: Intern | Pay: GHS 1200.00
+
+Total payroll: GHS 12675.00
+10% bonus for Esi Owusu: GHS 260.00
+15% bonus for Esi Owusu: GHS 390.00
+
+Employee descriptions:
+Akosua Mensah is on a fixed amount.
+Kojo Asare worked 170.0 hours.
+Esi Owusu made sales of GHS 12000.00.
+Yaw Boateng is on a fixed amount.
+
+```
+
+## q4-abstraction — PASS
+```text
+SENDING NOTIFICATIONS
+Channel: SMS | Recipient: 0241234567 | Message: Your registration is complete.... | Cost: GHS 0.05
+Channel: Email | Recipient: student@ug.edu.gh | Message: Your course registration confi... | Cost: GHS 0.00
+Channel: App push | Recipient: tok_1234567890ABC | Message: You have a new notice from the... | Cost: GHS 0.00
+FAILED: Invalid recipient for SMS notification (12345).
+Channel: SMS | Recipient: 0559876543 | Message: This is a longer SMS message u... | Cost: GHS 0.10
+
+Total cost of valid notifications: GHS 0.15
+
+SCHEDULING VALID SCHEDULABLE NOTIFICATIONS
+SMS to 0241234567 scheduled for 2027-01-05 09:00.
+Email to student@ug.edu.gh scheduled for 2027-01-05 09:00.
+SMS to 0559876543 scheduled for 2027-01-05 09:00.
+
+```
